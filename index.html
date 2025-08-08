@@ -21,13 +21,13 @@
         nav{
             position: fixed;
             top: 0;
-            width: 100;
+            width: 100%;
             background: rgb(255, 255, 255 , 0.95);
             backdrop-filter:blur(10px);
             z-index: 1000;
-            padding: 1rem;
+            padding: 1rem 0;
             box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);         
-             transition: all 0.3s ease;
+            transition: all 0.3s ease;
         }
 
         nav.scrolled {
@@ -49,12 +49,18 @@
             font-weight: bold;
             color: #667eea;
             text-decoration: none;
+            margin-right: 1rem;
+        }
+        .nav-left{
+            display: flex;
+            align-items: center;
         }
 
         .nav-links {
             display: flex;
             list-style: none;
             gap: 2rem;
+            margin-left: auto;
         }
 
         .nav-links a {
@@ -574,7 +580,9 @@
     <!-- Navigation -->
     <nav id="navbar">
         <div class="nav-container">
+            <div class="nav-left">
             <a href="#home" class="logo">WELCOME!...</a>
+        </div>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
